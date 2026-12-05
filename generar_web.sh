@@ -1,5 +1,5 @@
 #!/bin/bash
-color_fondo="lightblue"
+color_fondo=$(cat "$HOME/sc1juanma/colores.txt")
 destino="$HOME/sc1juanma/html/index.html"
 
 cat > "$destino" << EOF
